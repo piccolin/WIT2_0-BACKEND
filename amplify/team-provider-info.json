@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-backend-dev-94e53-authRole",
+      "UnauthRoleArn": "arn:aws:iam::327816341443:role/amplify-backend-dev-94e53-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::327816341443:role/amplify-backend-dev-94e53-authRole",
+      "Region": "us-east-2",
+      "DeploymentBucketName": "amplify-backend-dev-94e53-deployment",
+      "UnauthRoleName": "amplify-backend-dev-94e53-unauthRole",
+      "StackName": "amplify-backend-dev-94e53",
+      "StackId": "arn:aws:cloudformation:us-east-2:327816341443:stack/amplify-backend-dev-94e53/156c7700-db4d-11f0-85ec-06c784eec5db",
+      "AmplifyAppId": "d2o07l5bq1p0fu"
+    },
+    "categories": {
+      "api": {
+        "backend": {}
+      }
+    }
+  }
+}

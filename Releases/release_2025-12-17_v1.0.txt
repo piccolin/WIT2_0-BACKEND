@@ -1,0 +1,52 @@
+* => indicates the default from terminal
+
+1) initialize environment
+
+sudo amplify init
+    environment:        * dev
+    editor:             * Intellij IDEA
+    app:                * javascript
+    framework:          none
+    source dir:         * src
+    dist:               * dist
+    build command:      * (npm run-script build)
+    start command:      * (npm run-script start)
+    authentication:     AWS access keys
+    accessKeyId:        key created in AWS Iam
+    secretAccessKey:    key created in AWS Iam
+    region:             us-east-2
+
+ IMPORTANT: Make sure you copy access data and store it.
+            Access data is only available for single use through AWS Iam UI
+
+
+2) add API
+
+ sudo amplify add api
+    service:                    GraphQL
+    name:                       backend
+    authorization:              IAM
+    additional auths:           n
+    enable conflict detection:  y
+    conflict strategy:          Optimistic Concurrency
+    schema template:            Blank Schema
+
+
+3) Author schema.graphql
+
+4) push changes to AWS
+
+sudo amplify push
+    want to continue:           y
+    create API key:             y
+    API description             wit_2_0_dev
+    expire:                     365
+    generate code:              y
+    language target             typescript
+    file name pattern:          * (src/graphql/**/*.ts)
+    generate operations:        y
+    statement depth:            3
+    generated file name:        * (src/API.ts)
+
+5) confirm changes are in AWS Dynamo Db & AWS Appsync via dashboard
+
